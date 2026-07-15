@@ -28,7 +28,7 @@ Implementing AWS security best practices helps to:
 
 ## Services Covered
 
-| Service | Purpose |
+|Service | Purpose |
 |----------|---------|
 | IAM | Identity and Access Management |
 | EC2 | Secure virtual servers |
